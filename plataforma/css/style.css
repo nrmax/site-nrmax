@@ -1239,4 +1239,67 @@ a {
     }
 }
 
+/* Dois modelos de tração lado a lado dentro do cartão preto */
+#compatibilidade .split-image-half.compare {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+#compatibilidade .split-image-half.compare .model {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+}
+
+#compatibilidade .split-image-half.compare .model img {
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    object-position: center;
+    margin: 0 !important;
+    box-sizing: border-box;
+}
+
+#compatibilidade .split-image-half.compare .model img.mirror {
+    transform: scaleX(-1);
+}
+
+#compatibilidade .split-image-half.compare figcaption {
+    margin: 0;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+@media (max-width: 992px) {
+    #compatibilidade .split-image-half.compare {
+        height: auto;
+        min-height: auto;
+        gap: 12px;
+        padding: 20px 15px;
+    }
+
+    #compatibilidade .split-image-half.compare .model img {
+        max-height: 320px;
+    }
+
+    #compatibilidade .split-image-half.compare figcaption {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+}
+
 
