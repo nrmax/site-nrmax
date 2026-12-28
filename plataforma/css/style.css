@@ -227,19 +227,22 @@ a {
     max-width: 500px;
 }
 
-/* Dois modelos do equipamento lado a lado no hero */
+/* Dois modelos do equipamento lado a lado no hero,
+   ocupando o mesmo espaço da imagem original (1024x1024 exibida a 500px) */
 .cargo-image-duos {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 16px;
+    max-width: 544px;
+    padding-right: 0;
 }
 
 .cargo-image-duos img {
-    width: auto;
-    max-width: 46%;
+    width: calc((100% - 16px) / 2);
+    max-width: none;
+    min-width: 0;
     height: auto;
-    max-height: 480px;
     object-fit: contain;
 }
 
@@ -761,10 +764,10 @@ a {
     }
 
     .cargo-banner .cargo-image.cargo-image-duos img {
-        width: auto !important;
-        max-width: 48% !important;
+        width: calc((100% - 10px) / 2) !important;
+        max-width: none !important;
+        min-width: 0;
         height: auto;
-        max-height: 300px;
         object-fit: contain;
     }
 
