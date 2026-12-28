@@ -208,7 +208,7 @@ a {
 
 .cargo-container {
     display: flex;
-    max-width: 1000px;
+    max-width: 1200px;
     width: 100%;
     align-items: center;
     position: relative;
@@ -217,7 +217,7 @@ a {
 /* Removed grunge background */
 
 .cargo-image {
-    flex: 1;
+    flex: 1.2;
     z-index: 10;
     padding-right: 40px;
 }
@@ -225,6 +225,22 @@ a {
 .cargo-image img {
     width: 100%;
     max-width: 500px;
+}
+
+/* Dois modelos do equipamento lado a lado no hero */
+.cargo-image-duos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.cargo-image-duos img {
+    width: auto;
+    max-width: 46%;
+    height: auto;
+    max-height: 480px;
+    object-fit: contain;
 }
 
 .cargo-content {
@@ -737,6 +753,19 @@ a {
         object-fit: contain;
         margin: 0 auto;
         display: block;
+    }
+
+    .cargo-banner .cargo-image.cargo-image-duos {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .cargo-banner .cargo-image.cargo-image-duos img {
+        width: auto !important;
+        max-width: 48% !important;
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
     }
 
     .cargo-banner .cargo-content {
