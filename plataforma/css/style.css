@@ -1024,9 +1024,10 @@ a {
 }
 
 .faq-right {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
+    align-items: start;
 }
 
 .faq-item {
@@ -1091,7 +1092,7 @@ a {
 }
 
 .faq-item.active .faq-answer {
-    max-height: 250px;
+    max-height: 350px;
     padding: 0 25px 22px 75px;
 }
 
@@ -1113,7 +1114,11 @@ a {
         grid-template-columns: 1fr;
         gap: 50px;
     }
-    
+
+    .faq-right {
+        grid-template-columns: 1fr;
+    }
+
     .faq-left {
         position: static;
     }
